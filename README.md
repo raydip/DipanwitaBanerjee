@@ -62,19 +62,6 @@ Technologies:
 
 ---
 
-### Executive KPI Dashboard
-Enterprise dashboard used for leadership decision-making.
-
-Features:
-- Institutional performance KPIs
-- Financial & operational metrics
-- Interactive reporting
-
-Technologies:
-`Power BI` `Data Modeling`
-
----
-
 ## 📫 Connect With Me
 
 LinkedIn: (Add your LinkedIn URL)  
